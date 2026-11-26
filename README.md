@@ -24,4 +24,4 @@ Soy una persona responsable y comprometida. Me caracterizo por mi capacidad de a
 
 * Lyzt Dayana Simanca Saldarriga:
 19 años de edad, Seccional bajo Cauca, 5to semestre de Ingeniería Industrial.
-Me considero una persona proactiva y muy disciplinada, responsable para trabajar en grupo
+Me considero una persona proactiva y muy disciplinada, Me gusta aprender y responsable para trabajar en grupo 
