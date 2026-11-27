@@ -50,7 +50,8 @@ Los integrantes aceptamos trabajar de manera responsable y colaborativa, cumplie
 
 Los integrantes nos comprometemos a continuar trabajando de manera responsable y colaborativa logrando una revision y finalización del proyecto , entregando un trabajo completo que cumplan todos los requisitos establecidos **Para esta segunda entrega**
 
-## 6. Firmas inicial en constancia:
+## 6. Firmas iniciales en constancia:
 Daniel Zora Zuluaga, Alejandra López Franco, Karina Johanna Mejia Uparela, Lyzt Dayana Simanca Saldarriaga
 
-**Firmas en constancia final**
+**Firmas finales en contancia**
+Alejandra López Franco, Karina Johanna Mejia Uparela, Lyzt Dayana Simanca Saldarriaga 
