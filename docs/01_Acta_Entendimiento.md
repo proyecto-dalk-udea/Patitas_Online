@@ -87,7 +87,7 @@ Los integrantes aceptamos trabajar de manera responsable y colaborativa, cumplie
 
 Las tres integrantes actuales nos comprometemos a continuar trabajando de manera responsable y colaborativa, garantizando la revisión y finalización del proyecto, el cumplimiento de los requisitos establecidos y la preparación para la sustentación.
 
-## 6. Firmas en constancia
+## 6. Firmas 
 
 **Primera entrega**
 
