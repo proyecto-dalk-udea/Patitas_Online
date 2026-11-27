@@ -1,9 +1,12 @@
 # ACTA 01 - DE ENTENDIMIENTO DEL PROYECTO
 
-**Proyecto** Patitas_Online
-**Fecha de elaboración inicial** 23 de agosto de 2026 
-**Fecha de actualización** 26 de noviembre de 2026
-**Lugar** Reunión virtual - Teams
+**Proyecto:** Patitas_Online
+
+**Fecha de elaboración inicial:** 23 de agosto de 2026 
+
+**Fecha de actualización:** 26 de noviembre de 2026
+
+**Lugar:** Reunión virtual - Teams
 
 ## Asistentes iniciales :
 
