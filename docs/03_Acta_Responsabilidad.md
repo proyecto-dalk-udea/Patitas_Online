@@ -1,9 +1,12 @@
 
 # ACTA 03 - DE RESPONSABILIDAD
-Proyecto:Patitas_Online
-Fecha: 30 de agosto de 2026
+**Proyecto:** Patitas_Online
+**Fecha de elaboración inicial:** 30 de agosto de 2026
+**Fecha de actualización:** 26 de noviembre de 2026
 
-## Asistentes:
+## Integrantes
+
+**Asistentes iniciales:**
 * Daniel Zora Zuluaga
 * Alejandra López Franco
 * Karina Johanna Mejia Uparela
@@ -37,5 +40,8 @@ Todos los integrantes nos comprometemos a:
 * Revisar el trabajo antes de las entregas.
 * Conocer y comprender el funcionamiento general del proyecto.
 
-## Firmas:
+## Firmas iniciales :
 Daniel Zora Zuluaga, Alejandra López Franco, Karina Johanna Mejia Uparela, Lyzt Dayana Simanca Saldarriaga
+
+## Firmas actuales :
+Alejandra López Franco, Karina Johanna Uparela, Lyzt Dayana Simanca Saldarriaga
