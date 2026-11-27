@@ -1,1 +1,2 @@
-
+1|Maria Prueba|CC|1000000007|Celular|3000000007|maria@example.com||Sugerencia|08/11/2026|Redes sociales|Jornada de adopción|Se propone realizar una jornada de adopción de perros y gatos.|Perro|Campus Medellín - Ciudad Universitaria|Solucionada|08/12/2026|18/11/2026
+2|Felipe Prueba|CC|1000000008|Celular|3000000008|felipe@example.com||Sugerencia|22/11/2026|Presencial|Puntos de alimentación|Se propone instalar puntos de alimentación para los gatos.|Gato|Campus Medellín - Ciudadela Robledo|Registrada|22/12/2026|
