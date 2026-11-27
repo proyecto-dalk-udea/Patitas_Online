@@ -21,7 +21,7 @@
 ## 1. Objetivo:
 Como equipo acordamos desarrollar el proyecto Gestor de PQRS, cumpliendo los requisitos establecidos para el trabajo final y entregando un programa funcional, organizado y comprensible para todos los integrantes.
 
-**Para esta segunda entrega** Nuestro objetivo es culminar satisfactoriamente esta ultima entrega, que cada uno de los integrantes participe activamente en la solución de los diferentes puntos del trabajo, Dominar el funcionamiento general del programa, logrando que cada integramte conozca y logre comprender su desarrollo, Para asi responder por el trabajo durante la sustentación.
+**Para esta segunda entrega** Nuestro objetivo es culminar satisfactoriamente esta ultima entrega, que cada uno de los integrantes participe en la solución de los diferentes puntos del trabajo, logrando dominar el funcionamiento general del programa, que cada integramte conozca y logre comprender su desarrollo, Para asi responder por el trabajo durante la sustentación.
 
 ## 3. Expectativas  de los integrantes:
 * Daniel Zora Zuluaga:	Espera fortalecer sus conocimientos de programación y aportar al desarrollo de la estructura general del programa.
@@ -45,8 +45,12 @@ Como equipo esperemos :
 * Asegurarnos que todos los integrantes conozcan y entiendan las actividades que cada uno desarrollo durante el proyecto
 * Revisar y compartir  entre todos los avances del trabajo antes de la entrega final
 
-  ## 5. Acuerdo
+ ## 5. Acuerdo
 Los integrantes aceptamos trabajar de manera responsable y colaborativa, cumpliendo las actividades que sean asignadas y participando en las diferentes etapas del proyecto.
 
-## 6. Firmas en constancia:
+Los integrantes nos comprometemos a continuar trabajando de manera responsable y colaborativa logrando una revision y finalización del proyecto , entregando un trabajo completo que cumplan todos los requisitos establecidos **Para esta segunda entrega**
+
+## 6. Firmas inicial en constancia:
 Daniel Zora Zuluaga, Alejandra López Franco, Karina Johanna Mejia Uparela, Lyzt Dayana Simanca Saldarriaga
+
+**Firmas en constancia final**
