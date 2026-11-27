@@ -1,1 +1,2 @@
-
+1|Sofia Prueba|CC|1000000005|Celular|3000000005|sofia@example.com||Reclamo|20/11/2026|Correo electrónico|Seguimiento de atención|Se solicita información sobre una atención veterinaria pendiente.|Perro|Campus Medellín - Ciudadela Robledo|En proceso|20/12/2026|
+2|Andres Prueba|CC|1000000006|Celular|3000000006|andres@example.com||Reclamo|01/11/2026|Página web|Respuesta pendiente|Se solicita respuesta a una solicitud de atención anterior.|Gato|Campus Medellín - Ciudad Universitaria|Registrada|01/12/2026|
