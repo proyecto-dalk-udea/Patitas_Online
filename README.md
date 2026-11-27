@@ -65,7 +65,7 @@ Los detalles de esta novedad se encuentran documentados en el [Acta de colaborac
 Para ejecutar Patitas Online, se debe descargar o clonar el repositorio y ejecutar el archivo principal desde la carpeta raíz del proyecto:
 
 ```bash
-python src/main.py
+!python src/main.py
 ```
 
 ## Documentación del proyecto
