@@ -19,7 +19,7 @@ Comprobar que las funciones de registro, consulta, actualización de estados, ge
 - **Proyecto:** Patitas Online.
 - **Tipo de aplicación:** Programa de consola.
 - **Almacenamiento:** Archivos de texto (.txt).
-- **Fecha de las pruebas:** 18 de noviembre de 2026.
+- **Fecha de las pruebas:** 18 y 26 de noviembre de 2026.
 
 ## 4. Pruebas realizadas
 
