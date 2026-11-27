@@ -21,6 +21,8 @@ Para el desarrollo del proyecto Gestor de PQRS, se acuerda la siguiente distribu
 * Lyzt Dayana Simanca Saldarriaga: será responsable de la elaboración y organización del README, la licencia del proyecto y la preparación de la presentación final.                                     
 Aunque cada integrante tiene una responsabilidad principal, todos participarán en la revisión del proyecto, aportarán ideas y deberán conocer el funcionamiento general del programa para la sustentación.
 
+**Para esta segunda entrega** Todos los integrantes nos comprometemos a adquirir responsabilidades compartidas, entre estas el realizar pruebas, revisiones y correcciones dentro del programa , verificando que cada una de las partes desarrolladas por los integrantes funcionen correctamente 
+
 ## 2. Entrega de avances
 El equipo se compromete a cumplir con los avances establecidos para el proyecto:
 * Entrega 1 – Semana 8: documentación inicial y elementos solicitados para la primera entrega.
@@ -31,6 +33,11 @@ Los avances se revisarán previamente para realizar las correcciones necesarias 
 ## 3. Seguimiento
 El equipo realizará reuniones periódicas para revisar el avance del proyecto y verificar que las actividades se estén cumpliendo.
 Si es necesario modificar alguna responsabilidad o fecha, el cambio será hablado y acordado entre todos los integrantes.
+
+**Para la segunda entrega**
+*Durante el desarrollo del proyecto como equipo logramos avances importantes en la organización del sistema de gestión de las PQRS, donde cada integrante asumió responsabilidades , logrando el cumplimiento de todas las actividades asignadas
+*se organizaron los archivos README y la licencia del proyecto.
+*se realizaron pruebas y revisiones del programa mediante su ejecución para identificar errores, hacer ajustes y finalizar comprobando el funcionamiento del programa 
 
 ## 4. Compromiso del equipo
 Todos los integrantes nos comprometemos a:
