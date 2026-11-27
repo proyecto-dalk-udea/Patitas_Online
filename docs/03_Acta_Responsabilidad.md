@@ -6,14 +6,14 @@
 
 ## Integrantes
 
-### Integrantes iniciales
+ **Integrantes iniciales - Primera entrega**
 
 * Daniel Zora Zuluaga.
 * Alejandra López Franco.
 * Karina Johanna Mejía Uparela.
 * Lyzt Dayana Simanca Saldarriaga.
 
-### Integrantes actuales – Segunda entrega
+**Integrantes actuales – Segunda entrega**
 
 * Alejandra López Franco.
 * Karina Johanna Mejía Uparela.
@@ -21,7 +21,7 @@
 
 ## 1. Distribución de responsabilidades
 
-### Primera entrega
+**Primera entrega**
 
 Para el desarrollo del proyecto Gestor de PQRS, se acordó la siguiente distribución de responsabilidades:
 
@@ -35,7 +35,7 @@ Para el desarrollo del proyecto Gestor de PQRS, se acordó la siguiente distribu
 
 Aunque cada integrante tenía una responsabilidad principal, todos debían participar en la revisión del proyecto, aportar ideas y conocer el funcionamiento general del programa.
 
-### Segunda entrega
+**Segunda entrega**
 
 Debido al cambio en la conformación del equipo, autorizado por el docente y documentado en el [Acta de colaboración](02_Acta_Colaboracion.md), las tres integrantes actuales asumieron de manera conjunta las actividades pendientes del proyecto.
 
@@ -66,7 +66,7 @@ El equipo realizará reuniones periódicas para revisar los avances del proyecto
 
 Si es necesario modificar alguna responsabilidad o fecha, el cambio será discutido y acordado entre las integrantes.
 
-### Avances de la segunda entrega
+**Avances de la segunda entrega**
 
 Durante la segunda etapa del proyecto se lograron los siguientes avances:
 
@@ -91,14 +91,14 @@ Las integrantes actuales nos comprometemos a:
 
 ## 5. Firmas en constancia
 
-### Primera entrega
+**Primera entrega**
 
 * Daniel Zora Zuluaga.
 * Alejandra López Franco.
 * Karina Johanna Mejía Uparela.
 * Lyzt Dayana Simanca Saldarriaga.
 
-### Segunda entrega
+**Segunda entrega**
 
 * Alejandra López Franco.
 * Karina Johanna Mejía Uparela.
