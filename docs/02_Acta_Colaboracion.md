@@ -8,15 +8,15 @@
 ## Integrantes
 
 **Integrantes iniciales:**
-- Daniel Zora Zuluaga.
-- Alejandra López Franco.
-- Karina Johanna Mejía Uparela.
-- Lyzt Dayana Simanca Saldarriaga.
+- Daniel Zora Zuluaga
+- Alejandra López Franco
+- Karina Johanna Mejía Uparela
+- Lyzt Dayana Simanca Saldarriaga
 
 **Integrantes actuales:**
-- Alejandra López Franco.
-- Karina Johana Mejía Uparela.
-- Lyzt Dayana Simanca Saldarriaga.
+- Alejandra López Franco
+- Karina Johanna Mejía Uparela
+- Lyzt Dayana Simanca Saldarriaga
 
 ## 1. Forma de trabajo
 
