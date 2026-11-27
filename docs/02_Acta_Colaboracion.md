@@ -118,7 +118,7 @@ En ella se observa la cantidad de commits y las modificaciones realizadas por ca
 
 Estas estadísticas constituyen una evidencia complementaria del seguimiento al trabajo colaborativo y no representan necesariamente la totalidad del esfuerzo realizado por cada integrante.
 
-## Firmas
+## Firmas 
 
 Las integrantes actuales manifiestan estar de acuerdo con la actualización de los compromisos y las condiciones de trabajo establecidas para continuar con el proyecto.
 
