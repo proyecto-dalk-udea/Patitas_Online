@@ -29,3 +29,28 @@ Este plan se establece de acuerdo con las actividades y el cronograma definidos 
 La versión 0.8 corresponde a la primera entrega, mientras que la versión 0.15 representa la preparación y entrega final del software en la semana 15. En la semana 16 se realizará la presentación y sustentación del proyecto.
 
 Este proceso permitirá mantener organizada la evolución de Patitas Online y verificar que los avances del software estén relacionados con las actividades definidas en el Plan de Proyecto.
+
+## Versión final del software
+
+La versión final de Patitas Online incluye las siguientes funcionalidades:
+
+- Registro de peticiones, quejas, reclamos y sugerencias (PQRS).
+- Generación de radicados consecutivos.
+- Consulta de solicitudes registradas.
+- Actualización del estado de las solicitudes.
+- Validación de los datos ingresados.
+- Almacenamiento de información en archivos planos.
+- Generación de comprobantes de registro.
+- Generación de reportes y estadísticas.
+
+El funcionamiento del programa fue revisado con el docente. Las actividades finales se concentran en la organización del repositorio, la documentación y las evidencias de funcionamiento.
+
+## Sustentación del proyecto
+
+Durante la semana 16 se realizará la sustentación del proyecto Patitas Online, correspondiente a la versión 1.0.
+
+Todos los integrantes del equipo deberán conocer y comprender el funcionamiento del programa y estar preparados para responder las preguntas del docente, demostrando los conocimientos adquiridos durante el desarrollo del proyecto.
+
+## Control de versiones
+
+GitHub se utiliza como herramienta de control de versiones, permitiendo conservar el historial de cambios, identificar las contribuciones de los integrantes y mantener organizada la evolución del software y su documentación.
