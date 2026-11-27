@@ -1,8 +1,11 @@
 # ACTA 01 - DE ENTENDIMIENTO DEL PROYECTO
 
 **Proyecto:** Patitas Online
+
 **Fecha de elaboración inicial:** 23 de agosto de 2026 
+
 **Fecha de actualización:** 26 de noviembre de 2026
+
 **Lugar:** Reunión virtual - Teams
 
 ## Asistentes iniciales :
@@ -29,6 +32,11 @@ Como equipo acordamos desarrollar el proyecto Gestor de PQRS, cumpliendo los req
 * Karina Johanna Mejia Uparela:	Espera adquirir experiencia en el manejo de archivos y contribuir al funcionamiento del programa.
 * Lyzt Dayana Simanca Saldarriaga:	Espera fortalecer sus conocimientos en estadísticas, reportes y pruebas del programa.
 
+**Para esta segunda entrega**
+*Alejandra López Franco: Espera profundizar sus conocimientos en programación, continuar desarrollando validaciones. Garantizando  que el programa funcione de manera organizada y eficiente logrando que el sistema ejecute correctamente los datos ingresados por los usuarios.
+*Karina Johana Mejía Franco Uparela:  Espera continuar fortaleciendo sus habilidades en el funcionamiento del  programa, llevando a cabo que la información del sistema se gestione de la mejor manera 
+*Lyzt Dayana Simanca Saldarriaga : Espera fortalecer sus conocimientos en el análisis estadístico, la generación de informes y pruebas del programa, verificando los resultados obtenidos 
+
 ## 4. Expectativas inicial como Equipo
 Como equipo esperamos:
 * Distribuir el trabajo de manera equitativa.
@@ -53,5 +61,5 @@ Los integrantes nos comprometemos a continuar trabajando de manera responsable y
 ## 6. Firmas iniciales en constancia:
 Daniel Zora Zuluaga, Alejandra López Franco, Karina Johanna Mejia Uparela, Lyzt Dayana Simanca Saldarriaga
 
-**Firmas finales en contancia**
+**Firmas Actuales en constancia**
 Alejandra López Franco, Karina Johanna Mejia Uparela, Lyzt Dayana Simanca Saldarriaga 
