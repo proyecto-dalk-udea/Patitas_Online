@@ -40,10 +40,14 @@ El equipo realizará reuniones periódicas para revisar el avance del proyecto y
 Si es necesario modificar alguna responsabilidad o fecha, el cambio será hablado y acordado entre todos los integrantes.
 
 **Para la segunda entrega**
-*Durante el desarrollo del proyecto como equipo logramos avances importantes en la organización del sistema de gestión de las PQRS, donde cada integrante asumió responsabilidades
+
+*Durante el desarrollo del proyecto como equipo logramos avances importantes en la organización del sistema de gestión de las PQRS, donde cada integrante asumió responsabilidades.
+
 *se actualizaron los archivos README y la licencia del proyecto.
+
 *se realizaron pruebas y revisiones del programa mediante su ejecución para identificar errores, hacer ajustes y finalizar comprobando el funcionamiento del programa 
-*Fortalecimos como equipo el trabajo colaborativo y responsable
+*Fortalecimos como equipo el trabajo colaborativo y responsable-
+
 ## 4. Compromiso del equipo
 Todos los integrantes nos comprometemos a:
 * Cumplir con las responsabilidades asignadas.
