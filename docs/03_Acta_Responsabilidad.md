@@ -1,9 +1,9 @@
 
 # ACTA 03 - DE RESPONSABILIDAD
 
-**Proyecto:** Patitas_Online:
-**Fecha de elaboración inicial:** 30 de agosto de 2026:
-**Fecha de actualización:** 26 de noviembre de 2026:
+**Proyecto:** Patitas_Online
+**Fecha de elaboración inicial:** 30 de agosto de 2026
+**Fecha de actualización:** 26 de noviembre de 2026
 
 ## Integrantes
 
