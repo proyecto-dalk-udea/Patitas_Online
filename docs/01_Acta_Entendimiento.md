@@ -1,9 +1,9 @@
 # ACTA 01 - DE ENTENDIMIENTO DEL PROYECTO
 Proyecto: Patitas_Online
 
-**Fecha de elaboración inicial:** 23 de agosto de 2026 
-**Fecha de actualización:**
-**Lugar:** Reunión virtual - Teams
+** Fecha de elaboración inicial:** 23 de agosto de 2026 
+** Fecha de actualización:**
+** Lugar:** Reunión virtual - Teams
 
 ## Asistentes iniciales :
 
@@ -14,9 +14,9 @@ Proyecto: Patitas_Online
 
  ## Asistentes actuales:
  
- *Alejandra López Zuluaga - Ing. Industrial
- *Karina Johanna Mejia Uparela - Ing. Industrial 
- *Lyzt Dayana Simanca Saldarriaga - Ing. Industrial
+ * Alejandra López Zuluaga - Ing. Industrial
+ * Karina Johanna Mejia Uparela - Ing. Industrial 
+ * Lyzt Dayana Simanca Saldarriaga - Ing. Industrial
 
 ## 1. Objetivo:
 Como equipo acordamos desarrollar el proyecto Gestor de PQRS, cumpliendo los requisitos establecidos para el trabajo final y entregando un programa funcional, organizado y comprensible para todos los integrantes.
