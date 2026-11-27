@@ -7,16 +7,16 @@
 
 ## Asistentes iniciales
 
-* Daniel Zora Zuluaga - Ing. Industrial.
-* Alejandra López Franco - Ing. Industrial.
-* Karina Johanna Mejía Uparela - Ing. Industrial.
-* Lyzt Dayana Simanca Saldarriaga - Ing. Industrial.
+* Daniel Zora Zuluaga
+* Alejandra López Franco 
+* Karina Johanna Mejía Uparela 
+* Lyzt Dayana Simanca Saldarriaga 
 
 ## Integrantes actuales – Segunda entrega
 
-* Alejandra López Franco - Ing. Industrial.
-* Karina Johanna Mejía Uparela - Ing. Industrial.
-* Lyzt Dayana Simanca Saldarriaga - Ing. Industrial.
+* Alejandra López Franco 
+* Karina Johanna Mejía Uparela 
+* Lyzt Dayana Simanca Saldarriaga 
 
 ## 1. Objetivo
 
