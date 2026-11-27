@@ -1,1 +1,2 @@
-
+1|Ana Prueba|CC|1000000001|Celular|3000000001|ana@example.com||Peticion|01/11/2026|Presencial|Atención veterinaria|Se solicita atención veterinaria para un perro del campus.|Perro|Campus Medellín - Ciudad Universitaria|Solucionada|01/12/2026|06/11/2026
+2|Carlos Prueba|CC|1000000002|Celular|3000000002|carlos@example.com||Peticion|15/11/2026|Correo electrónico|Alimentación de gatos|Se solicita apoyo para la alimentación de los gatos del campus.|Gato|Campus Medellín - Ciudadela Robledo|En proceso|15/12/2026|
