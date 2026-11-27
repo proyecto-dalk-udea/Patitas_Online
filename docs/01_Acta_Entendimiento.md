@@ -5,14 +5,16 @@
 **Fecha de actualización:** 26 de noviembre de 2026  
 **Lugar:** Reunión virtual - Teams
 
-## Asistentes iniciales
+## Integrantes 
 
+**Integrantes iniciales - Primera entrega**
 * Daniel Zora Zuluaga
 * Alejandra López Franco 
 * Karina Johanna Mejía Uparela 
 * Lyzt Dayana Simanca Saldarriaga 
 
-## Integrantes actuales – Segunda entrega
+
+ **Integrantes actuales - Segunda entrega**
 
 * Alejandra López Franco 
 * Karina Johanna Mejía Uparela 
