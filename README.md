@@ -25,3 +25,54 @@ Soy una persona responsable y comprometida. Me caracterizo por mi capacidad de a
 * Lyzt Dayana Simanca Saldarriga:
 19 años de edad, Seccional bajo Cauca, 5to semestre de Ingeniería Industrial.
 Me considero una persona proactiva y muy disciplinada, Me gusta aprender y responsable para trabajar en grupo 
+
+## Funcionalidades del sistema
+
+- Registro de peticiones, quejas, reclamos y sugerencias (PQRS).
+- Generación de números de radicado consecutivos.
+- Consulta de solicitudes registradas.
+- Actualización del estado de las solicitudes.
+- Validación de los datos ingresados.
+- Almacenamiento de información en archivos planos.
+- Generación de comprobantes de registro.
+- Generación de reportes y estadísticas.
+
+## Estructura del repositorio
+
+| Carpeta | Descripción |
+|---|---|
+| `src/` | Código fuente del programa desarrollado en Python. |
+| `docs/` | Documentación, actas, manual de usuario y pruebas funcionales. |
+| `images/` | Logo y recursos gráficos del proyecto. |
+| `data/` | Archivos planos para el almacenamiento de las PQRS. |
+
+## Tecnologías utilizadas
+
+- Python.
+- Google Colab.
+- GitHub.
+- Markdown.
+- Archivos planos (.txt).
+
+## Ejecución del programa
+
+Para ejecutar Patitas Online, se debe descargar o clonar el repositorio y ejecutar el archivo principal desde la carpeta raíz del proyecto:
+
+```bash
+python src/main.py
+```
+
+## Documentación del proyecto
+
+- [Acta de entendimiento](docs/01_Acta_Entendimiento.md)
+- [Acta de colaboración](docs/02_Acta_Colaboracion.md)
+- [Acta de responsabilidad](docs/03_Acta_Responsabilidad.md)
+- [Especificación de requisitos](docs/05_Requisitos.md)
+- [Plan del proyecto](docs/06_Plan_proyecto.md)
+- [Plan de versionado](docs/07_Plan_Versionado.md)
+- [Manual de usuario](docs/08_Manual_Usuario.md)
+- [Pruebas funcionales](docs/09_Pruebas_Funcionales.md)
+
+## Licencia
+
+La información sobre la licencia del proyecto se encuentra disponible en el archivo [LICENSE.md](LICENSE.md).
