@@ -62,11 +62,31 @@ Los detalles de esta novedad se encuentran documentados en el [Acta de colaborac
 
 ## Ejecución del programa
 
-Para ejecutar Patitas Online, se debe descargar o clonar el repositorio y ejecutar el archivo principal desde la carpeta raíz del proyecto:
+Para ejecutar Patitas Online desde Google Colab, se deben seguir los siguientes pasos:
 
-```bash
-python src/main.py
+1. Abrir un nuevo cuaderno en Google Colab.
+
+2. Clonar el repositorio de GitHub:
+
+```python
+!git clone https://github.com/proyecto-dalk-udea/Patitas_Online.git
 ```
+
+3. Ingresar a la carpeta del proyecto:
+
+```python
+%cd /content/Patitas_Online
+```
+
+4. Ejecutar el archivo principal:
+
+```python
+!python src/main.py
+```
+
+Una vez ejecutado el programa, se mostrará el menú principal de Patitas Online, permitiendo acceder a las diferentes funcionalidades del sistema.
+
+Los registros y comprobantes generados se almacenarán en la carpeta `data/` del entorno de ejecución.
 
 ## Documentación del proyecto
 
