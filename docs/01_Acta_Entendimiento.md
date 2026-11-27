@@ -12,7 +12,8 @@ Proyecto: Patitas_Online
 * Karina Johanna Mejia Uparela - Ing. Industrial
 * Lyzt Dayana Simanca Saldarriaga - Ing. Industrial
 
- **Asistentes actuales:** 
+ ## Asistentes actuales:
+ 
  *Alejandra López Zuluaga - Ing. Industrial
  *Karina Johanna Mejia Uparela - Ing. Industrial 
  *Lyzt Dayana Simanca Saldarriaga - Ing. Industrial
