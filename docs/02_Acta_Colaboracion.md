@@ -75,7 +75,7 @@ En el caso presentado con Daniel, durante la asesoría el profesor manifestó qu
 
 Después de esta conversación, las integrantes decidieron retirar a Daniel del equipo y continuar con el proyecto entre las tres.
 
-También se tomó la decisión de retirarlo como colaborador del repositorio de GitHub, ya que no continuará participando en el desarrollo del proyecto. Actualmente se presenta una diferencia en la visualización de los colaboradores: algunas integrantes todavía pueden verlo en GitHub, mientras que Karina, como propietaria del repositorio, ya no lo visualiza. Se revisará que el acceso quede retirado correctamente.
+También se tomó la decisión de retirarlo como colaborador del repositorio de GitHub, ya que no continuará participando en el desarrollo del proyecto. 
 
 Si Daniel llega a presentarse durante la sustentación o a participar en ella, las integrantes informarán nuevamente al profesor sobre la situación y explicarán lo ocurrido, incluyendo los motivos por los cuales se tomó la decisión de continuar sin él.
 
