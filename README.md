@@ -8,23 +8,29 @@
 
 Patitas Online es un sistema de gestión de PQRS para registrar, consultar y realizar seguimiento a las solicitudes relacionadas con la atención del Movimiento Estudiantil de Perros y Gatos (MEPEGA) de la Universidad de Antioquia.
 
-##  Integrantes del proyecto
+## Integrantes del proyecto
 
-* Daniel Zora Zuluaga:
-31 años de edad, Sede Medellín, 3er semestre de Ingeniería Industrial.
-Me considero una persona con habilidad para trabajar en grupo, proactivo y con muy buena comunicación mis principales fortalezas son la disciplina y constancia.
+### Equipo actual – Segunda entrega
 
-* Alejandra López Franco:
-19 años de edad, Sede Medellín, 4to semestre de Ingeniería Industrial.
-Soy una persona amable, perseverante, me gusta aprender y asumir nuevos retos. Tengo habilidad para trabajar en equipo y adaptarme fácilmente.
+* **Alejandra López Franco:**  
+19 años de edad, Sede Medellín, 4to semestre de Ingeniería Industrial.  
+Soy una persona amable y perseverante. Me gusta aprender y asumir nuevos retos. Tengo habilidad para trabajar en equipo y adaptarme fácilmente.
 
-* Karina Johanna Mejia Uparela:
-32 años de edad, Seccional Bajo Cauca, 5to semestre de Ingeniería Industrial.
+* **Karina Johanna Mejía Uparela:**  
+32 años de edad, Seccional Bajo Cauca, 5to semestre de Ingeniería Industrial.  
 Soy una persona responsable y comprometida. Me caracterizo por mi capacidad de aprendizaje, empatía, paciencia y facilidad para trabajar en equipo.
 
-* Lyzt Dayana Simanca Saldarriga:
-19 años de edad, Seccional bajo Cauca, 5to semestre de Ingeniería Industrial.
-Me considero una persona proactiva y muy disciplinada, Me gusta aprender y responsable para trabajar en grupo 
+* **Lyzt Dayana Simanca Saldarriaga:**  
+19 años de edad, Seccional Bajo Cauca, 5to semestre de Ingeniería Industrial.  
+Me considero una persona proactiva, disciplinada y responsable. Me gusta aprender y trabajar en equipo.
+
+### Actualización de la conformación del equipo
+
+Inicialmente, el proyecto estuvo conformado por cuatro integrantes. Durante la segunda etapa se presentó un cambio en la conformación del equipo, debido a la falta de participación de Daniel Zora Zuluaga en las actividades correspondientes a esta entrega.
+
+La situación fue comunicada al docente, quien autorizó la continuidad del proyecto con las tres integrantes actuales.
+
+Los detalles de esta novedad se encuentran documentados en el [Acta de colaboración](docs/02_Acta_Colaboracion.md). 
 
 ## Funcionalidades del sistema
 
@@ -67,6 +73,7 @@ python src/main.py
 - [Acta de entendimiento](docs/01_Acta_Entendimiento.md)
 - [Acta de colaboración](docs/02_Acta_Colaboracion.md)
 - [Acta de responsabilidad](docs/03_Acta_Responsabilidad.md)
+- [Reporte de visión](docs/04_Reporte_visión.md)
 - [Especificación de requisitos](docs/05_Requisitos.md)
 - [Plan del proyecto](docs/06_Plan_proyecto.md)
 - [Plan de versionado](docs/07_Plan_Versionado.md)
