@@ -1,1 +1,2 @@
-
+1|Laura Prueba|CC|1000000003|Celular|3000000003|laura@example.com||Queja|10/10/2026|Presencial|Demora en la atención|Se presenta una queja por la demora en la atención de un perro.|Perro|Campus Medellín - Ciudad Universitaria|Registrada|09/11/2026|
+2|David Prueba|CC|1000000004|Celular|3000000004|david@example.com||Queja|05/11/2026|Teléfono|Falta de información|Se reporta falta de información sobre la atención veterinaria.|Gato|Campus en el Área de la salud|Solucionada|05/12/2026|13/11/2026
