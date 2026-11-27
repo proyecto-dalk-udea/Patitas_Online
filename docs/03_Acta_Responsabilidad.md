@@ -15,7 +15,7 @@
 
 **Asistentes Actuales:**
 * Alejandra López Franco
-* Karina Johanna Mejía Upareoa
+* Karina Johanna Mejia Upareoa
 * Lyzt Dayana Simanca Saldarriaga
 
 ## 1. Distribución de responsabilidades
@@ -61,4 +61,4 @@ Todos los integrantes nos comprometemos a:
 Daniel Zora Zuluaga, Alejandra López Franco, Karina Johanna Mejia Uparela, Lyzt Dayana Simanca Saldarriaga
 
 ## Firmas actuales :
-Alejandra López Franco, Karina Johanna Uparela, Lyzt Dayana Simanca Saldarriaga
+Alejandra López Franco, Karina Johanna Mejia Uparela, Lyzt Dayana Simanca Saldarriaga
