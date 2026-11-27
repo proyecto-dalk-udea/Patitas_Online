@@ -110,6 +110,6 @@ Estas imágenes sirven como soporte de lo descrito en esta acta.
 
 Las integrantes actuales manifiestan estar de acuerdo con la actualización de los compromisos y las condiciones de trabajo establecidas para continuar con el proyecto.
 
-- Alejandra López Franco.
-- Karina Johanna Mejía Uparela.
-- Lyzt Dayana Simanca Saldarriaga.
+- Alejandra López Franco
+- Karina Johanna Mejía Uparela
+- Lyzt Dayana Simanca Saldarriaga
