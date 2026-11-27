@@ -1,10 +1,12 @@
 # ACTA 01 - DE ENTENDIMIENTO DEL PROYECTO
 Proyecto: Patitas_Online
+
 **Fecha de elaboración inicial:** 23 de agosto de 2026 
 **Fecha de actualización:**
 **Lugar:** Reunión virtual - Teams
 
 ## Asistentes iniciales :
+
 * Daniel Zora Zuluaga - Ing. Industrial
 * Alejandra López Franco - Ing. Industrial
 * Karina Johanna Mejia Uparela - Ing. Industrial
