@@ -1,5 +1,10 @@
 # ACTA 01 - DE ENTENDIMIENTO DEL PROYECTO
 
+**Proyecto:** Patitas Online  
+**Fecha de elaboración inicial:** 29 de agosto de 2026  
+**Fecha de actualización:** 26 de noviembre de 2026  
+**Lugar:** Medellín – Virtual
+
 **Proyecto:** Patitas Online
 
 **Fecha de elaboración inicial:** 23 de agosto de 2026 
