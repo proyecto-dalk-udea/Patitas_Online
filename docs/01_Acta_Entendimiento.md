@@ -61,5 +61,5 @@ Los integrantes nos comprometemos a continuar trabajando de manera responsable y
 ## 6. Firmas iniciales en constancia:
 Daniel Zora Zuluaga, Alejandra López Franco, Karina Johanna Mejia Uparela, Lyzt Dayana Simanca Saldarriaga
 
-**Firmas Actuales en constancia**
+## **Firmas Actuales en constancia**
 Alejandra López Franco, Karina Johanna Mejia Uparela, Lyzt Dayana Simanca Saldarriaga 
