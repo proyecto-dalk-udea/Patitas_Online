@@ -2,7 +2,7 @@
 
 **Proyecto:** Patitas_Online
 **Fecha de elaboración inicial:** 23 de agosto de 2026 
-**Fecha de actualización:**
+**Fecha de actualización:** 26 de noviembre de 2026
 **Lugar:** Reunión virtual - Teams
 
 ## Asistentes iniciales :
