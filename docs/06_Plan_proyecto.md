@@ -20,9 +20,7 @@ El proyecto Patitas Online será desarrollado mediante una planificación organi
 
 ## 2. Cronograma – Diagrama de Gantt
 
-En el siguiente diagrama de Gantt 
-presenta la distribución de las principales actividades del proyecto Patitas Online durante las 16 semaans del semestre.
-Se indican los responsables y el periodo estimado para realizar cada actividad
+En el siguiente diagrama de Gantt se presenta la distribución de las principales actividades del proyecto Patitas Online durante las 16 semanas del semestre. Se indican los responsables y el periodo estimado para realizar cada actividad.
 
 | Actividad | Responsable | S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -39,12 +37,12 @@ Se indican los responsables y el periodo estimado para realizar cada actividad
 | Revisión general | Todos | | | | | | | | 🟦 | | | | | | | 🟦 | 🟦 |
 | *Entrega 1* | Todos | | | | | | | | 🟨 | | | | | | | | |
 | *Entrega 2* | Todos | | | | | | | | | | | | | | | 🟨 | |
-| *Presentación final* | Todos | | | | | | | | | | | | | | | | 🟨 |
+| *Sustentación final* | Todos | | | | | | | | | | | | | | | | 🟨 |
 
 ### Convenciones 
 
-* 🟦 Actividades Programada.
-* 🟨 Entrega o Actividad de cierre
+* 🟦 Actividad programada.
+* 🟨 Entrega o actividad de cierre.
 
 El cronograma contempla las entregas establecidas para el proyecto y la participación de todos los integrantes en las actividades de revisión y de seguimiento. 
 
