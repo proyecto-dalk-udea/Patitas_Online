@@ -21,7 +21,7 @@
 ## 1. Objetivo:
 Como equipo acordamos desarrollar el proyecto Gestor de PQRS, cumpliendo los requisitos establecidos para el trabajo final y entregando un programa funcional, organizado y comprensible para todos los integrantes.
 
-**Para esta segunda entrega** Nuestro objetivo es culminar satisfactoriamente esta ultima entrega, que cada uno de los integrantes participe activamente en la solución de los diferentes puntos del trabajo, Dominar el funcionamiento general del programa, logrando que cada participante conozca, comprenda su desarrollo para poder responder por el trabajo durante la sustentación.
+**Para esta segunda entrega** Nuestro objetivo es culminar satisfactoriamente esta ultima entrega, que cada uno de los integrantes participe activamente en la solución de los diferentes puntos del trabajo, Dominar el funcionamiento general del programa, logrando que cada integramte conozca y logre comprender su desarrollo, Para asi responder por el trabajo durante la sustentación.
 
 ## 3. Expectativas  de los integrantes:
 * Daniel Zora Zuluaga:	Espera fortalecer sus conocimientos de programación y aportar al desarrollo de la estructura general del programa.
