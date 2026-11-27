@@ -12,8 +12,8 @@ Patitas Online es un sistema de gestión de PQRS para registrar, consultar y rea
 
 ### Equipo actual – Segunda entrega
 
-* **Alejandra López Franco:**  
-19 años de edad, Sede Medellín, 4to semestre de Ingeniería Industrial.  
+* **Alejandra López Franco:**
+*   20 años de edad, Sede Medellín, 4to semestre de Ingeniería Industrial.  
 Soy una persona amable y perseverante. Me gusta aprender y asumir nuevos retos. Tengo habilidad para trabajar en equipo y adaptarme fácilmente.
 
 * **Karina Johanna Mejía Uparela:**  
