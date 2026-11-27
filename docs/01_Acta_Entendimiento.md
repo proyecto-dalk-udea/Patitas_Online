@@ -17,7 +17,7 @@
 
  ## Asistentes actuales:
  
- * Alejandra López Zuluaga - Ing. Industrial
+ * Alejandra López Franco - Ing. Industrial
  * Karina Johanna Mejia Uparela - Ing. Industrial 
  * Lyzt Dayana Simanca Saldarriaga - Ing. Industrial
 
