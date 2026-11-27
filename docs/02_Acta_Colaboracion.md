@@ -7,13 +7,13 @@
 
 ## Integrantes
 
-**Integrantes iniciales:**
+**Integrantes iniciales - Primera entrega**
 - Daniel Zora Zuluaga
 - Alejandra López Franco
 - Karina Johanna Mejía Uparela
 - Lyzt Dayana Simanca Saldarriaga
 
-**Integrantes actuales:**
+**Integrantes actuales - Segunda entrega**
 - Alejandra López Franco
 - Karina Johanna Mejía Uparela
 - Lyzt Dayana Simanca Saldarriaga
@@ -63,25 +63,22 @@ Cada integrante deberá cumplir con las actividades y fechas acordadas.
 
 Si alguna integrante presenta dificultades para cumplir una tarea, deberá comunicarlo al equipo con anticipación para buscar una solución.
 
-Durante la segunda etapa del proyecto se presentó una situación relacionada con la falta de participación de Daniel Zora Zuluaga y el incumplimiento de los compromisos establecidos. Las demás integrantes realizaron intentos de comunicación y coordinación para contar con su participación, sin obtener la colaboración esperada.
+Durante el desarrollo del proyecto se presentó una situación con el integrante Daniel Zora Zuluaga, debido a su falta de participación en las actividades y al incumplimiento de los compromisos establecidos. Las demás integrantes realizaron intentos de comunicación y coordinación para contar con su participación, pero no se obtuvo la colaboración esperada.
 
 Ante esta situación, el equipo decidió consultar al docente durante una asesoría, con el propósito de informarle lo ocurrido y recibir orientación sobre la continuidad del proyecto.
 
 ## 7. Retiro de integrantes
+En caso de presentarse incumplimientos graves o repetidos, primero se buscará solucionar la situación mediante el diálogo. Si no se encuentra una solución, se consultará con el docente.
 
-En caso de presentarse incumplimientos graves o repetidos, se buscará solucionar la situación mediante el diálogo. Si no se encuentra una solución, se consultará con el docente.
+En el caso presentado con Daniel, durante la asesoría el profesor manifestó que las integrantes no tenían por qué asumir el trabajo de una persona que no estaba participando en el proyecto y que podían continuar sin él.
 
-Debido a la falta de participación de Daniel Zora Zuluaga durante la segunda etapa del proyecto, las integrantes informaron al docente sobre la situación, quien autorizó la continuidad del proyecto con las tres integrantes restantes.
+Después de esta conversación, las integrantes decidieron retirar a Daniel del equipo y continuar con el proyecto entre las tres.
 
-De acuerdo con esta decisión, el 25 de noviembre de 2026 se retiró a Daniel como colaborador del repositorio de GitHub.
+También se tomó la decisión de retirarlo como colaborador del repositorio de GitHub el día 25 de noviembre, ya que no continuará participando en el desarrollo del proyecto.
 
-Por lo tanto, para la segunda entrega y la sustentación final, el equipo estará conformado por:
+Si Daniel llega a presentarse durante la sustentación o a participar en ella, las integrantes informarán nuevamente al profesor sobre la situación y explicarán lo ocurrido, incluyendo los motivos por los cuales se tomó la decisión de continuar sin él.
 
-- Alejandra López Franco.
-- Karina Johanna Mejía Uparela.
-- Lyzt Dayana Simanca Saldarriaga.
-
-Las actividades pendientes serán redistribuidas entre las tres integrantes, garantizando el cumplimiento de los requisitos establecidos para la entrega final.
+Por lo tanto, para la segunda entrega, el equipo estará conformado por Alejandra López Franco, Karina Johana Mejía Uparela y Lyzt Dayana Simanca Saldarriaga.
 
 ## 8. Modificación de los acuerdos
 
