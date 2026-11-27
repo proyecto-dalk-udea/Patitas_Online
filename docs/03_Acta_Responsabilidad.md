@@ -13,6 +13,11 @@
 * Karina Johanna Mejia Uparela
 * Lyzt Dayana Simanca Saldarriaga
 
+**Asistentes Actuales:**
+* Alejandra López Franco
+* Karina Johanna Mejía Upareoa
+* Lyzt Dayana Simanca Saldarriaga
+
 ## 1. Distribución de responsabilidades
 Para el desarrollo del proyecto Gestor de PQRS, se acuerda la siguiente distribución de responsabilidades:
 * Daniel Zora Zuluaga: será responsable de la documentación y organización general del proyecto, incluyendo la estructura de las carpetas src/, docs/, images/ y data/.
@@ -35,8 +40,8 @@ El equipo realizará reuniones periódicas para revisar el avance del proyecto y
 Si es necesario modificar alguna responsabilidad o fecha, el cambio será hablado y acordado entre todos los integrantes.
 
 **Para la segunda entrega**
-*Durante el desarrollo del proyecto como equipo logramos avances importantes en la organización del sistema de gestión de las PQRS, donde cada integrante asumió responsabilidades , logrando el cumplimiento de todas las actividades asignadas
-*se organizaron los archivos README y la licencia del proyecto.
+*Durante el desarrollo del proyecto como equipo logramos avances importantes en la organización del sistema de gestión de las PQRS, donde cada integrante asumió responsabilidades
+*se actualizaron los archivos README y la licencia del proyecto.
 *se realizaron pruebas y revisiones del programa mediante su ejecución para identificar errores, hacer ajustes y finalizar comprobando el funcionamiento del programa 
 *Fortalecimos como equipo el trabajo colaborativo y responsable
 ## 4. Compromiso del equipo
