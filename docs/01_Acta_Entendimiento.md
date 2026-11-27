@@ -91,13 +91,13 @@ Las tres integrantes actuales nos comprometemos a continuar trabajando de manera
 
 **Primera entrega**
 
-* Daniel Zora Zuluaga.
-* Alejandra López Franco.
-* Karina Johanna Mejía Uparela.
-* Lyzt Dayana Simanca Saldarriaga.
+* Daniel Zora Zuluaga
+* Alejandra López Franco
+* Karina Johanna Mejía Uparela
+* Lyzt Dayana Simanca Saldarriaga
 
 **Segunda entrega**
 
-* Alejandra López Franco.
-* Karina Johanna Mejía Uparela.
-* Lyzt Dayana Simanca Saldarriaga.
+* Alejandra López Franco
+* Karina Johanna Mejía Uparela
+* Lyzt Dayana Simanca Saldarriaga
