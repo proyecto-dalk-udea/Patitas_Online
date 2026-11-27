@@ -89,7 +89,7 @@ Las integrantes actuales nos comprometemos a:
 * Conocer y comprender el funcionamiento general del proyecto.
 * Participar activamente en la sustentación.
 
-## 5. Firmas en constancia
+## 5. Firmas 
 
 **Primera entrega**
 
