@@ -106,6 +106,18 @@ Las evidencias relacionadas con las comunicaciones, los recordatorios y el segui
 
 Estas imágenes sirven como soporte de lo descrito en esta acta.
 
+### Evidencia de participación en GitHub
+
+La siguiente captura presenta las estadísticas de contribución de los integrantes del equipo en el repositorio Patitas Online, consultadas el 27 de noviembre de 2026.
+
+En ella se observa la cantidad de commits y las modificaciones realizadas por cada integrante durante el desarrollo del proyecto. Asimismo, se evidencia que las contribuciones de Daniel Zora Zuluaga se concentran en la etapa inicial, sin actividad visible durante noviembre.
+
+![Estadísticas de participación de los integrantes](../images/evidencia_repositorio_03.png)
+
+*Figura. Estadísticas de contribución de los integrantes del equipo. Fuente: GitHub, Insights - Contributors.*
+
+Estas estadísticas constituyen una evidencia complementaria del seguimiento al trabajo colaborativo y no representan necesariamente la totalidad del esfuerzo realizado por cada integrante.
+
 ## Firmas
 
 Las integrantes actuales manifiestan estar de acuerdo con la actualización de los compromisos y las condiciones de trabajo establecidas para continuar con el proyecto.
